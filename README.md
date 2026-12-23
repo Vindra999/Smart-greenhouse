@@ -1,3 +1,3 @@
 # Smart-greenhouse
-Proyek Akhir Internet Of things
+Proyek Akhir Mata Kuliah Internet Of things
 Prodi Informatika
